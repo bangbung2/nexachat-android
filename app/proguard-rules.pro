@@ -1,0 +1,1 @@
+-keepclassmembers class com.nexachat.app.MainActivity$Bridge { @android.webkit.JavascriptInterface <methods>; }

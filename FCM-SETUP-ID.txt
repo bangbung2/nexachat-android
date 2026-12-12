@@ -1,0 +1,13 @@
+NexaChat FCM integration
+
+Android Firebase app: com.nexachat.app
+Firebase project: kuncung-chat
+
+1. Deploy NexaChat-Worker-FCM.js to the same Cloudflare Worker.
+2. In Firebase Console > Project settings > Service accounts, generate a new private key JSON.
+3. In Cloudflare Worker Settings > Variables and Secrets, add secret named FCM_SERVICE_ACCOUNT and paste the FULL service-account JSON. Never place this private key in Android or public source.
+4. Enable Firebase Cloud Messaging API (Firebase Console / Google Cloud APIs).
+5. Build Android project with GitHub Actions. google-services.json is already in app/.
+6. Install, login, allow notifications. The app registers its FCM token automatically.
+
+Push is sent for DM/group room members and incoming calls. Public-room broadcast is not implemented because public rooms do not store a full recipient list.

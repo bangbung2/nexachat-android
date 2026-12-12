@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "905641917313",
+    "project_id": "kuncung-chat",
+    "storage_bucket": "kuncung-chat.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:905641917313:android:05119a504555e8659d0680",
+        "android_client_info": {
+          "package_name": "com.nexachat.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFTrVJPCAkblIYBjJzhNsh5vq8V3pGucI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
